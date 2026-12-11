@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atillai-expense-tracker"
+version = "0.1.0"
+description = "Persian-first personal expense tracker: income/expense entries, monthly budgets per category, Jalali-month summaries with a pure-CSS bar chart, Persian digits and Toman formatting. SQLite, zero dependencies, built-in RTL web UI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "AtillAI", email = "info@atillai.ir" },
+]
+keywords = ["persian", "expense-tracker", "jalali", "budget", "sqlite", "farsi", "rtl"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Natural Language :: Persian",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+atillai-expense = "atillai_expense_tracker.cli:main"
+
+[project.urls]
+Homepage = "https://atillai.ir"
+Repository = "https://github.com/AtillaAiGroup/expense-tracker-fa"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
