@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="'Segoe UI', Tahoma, 'Noto Sans Arabic', sans-serif">
+<rect width="1200" height="675" fill="#fff7e8"/>
+<text x="56" y="62" font-size="34" font-weight="700" fill="#451a03">Architecture</text>
+<text x="56" y="96" font-size="17" fill="#a8a29e">Zero runtime dependencies — Python standard library only</text>
+<line x1="600" y1="368" x2="196" y2="196" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="7 6"/><line x1="600" y1="368" x2="1004" y2="196" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="7 6"/><line x1="600" y1="368" x2="196" y2="540" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="7 6"/><line x1="600" y1="368" x2="1004" y2="540" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="7 6"/>
+<rect x="46" y="150" width="300" height="92" rx="16" fill="#ffffff" stroke="#d97706" stroke-width="2"/><text x="196" y="190" text-anchor="middle" font-size="20" font-weight="700" fill="#451a03">CLI · cli.py</text><text x="196" y="218" text-anchor="middle" font-size="14" fill="#78716c">atillai-expense (argparse)</text><rect x="854" y="150" width="300" height="92" rx="16" fill="#ffffff" stroke="#b45309" stroke-width="2"/><text x="1004" y="190" text-anchor="middle" font-size="20" font-weight="700" fill="#451a03">Web UI · web.py</text><text x="1004" y="218" text-anchor="middle" font-size="14" fill="#78716c">http.server · Persian RTL · CSS chart</text><rect x="46" y="494" width="300" height="92" rx="16" fill="#ffffff" stroke="#65a30d" stroke-width="2"/><text x="196" y="534" text-anchor="middle" font-size="20" font-weight="700" fill="#451a03">jalali.py</text><text x="196" y="562" text-anchor="middle" font-size="14" fill="#78716c">Gregorian ↔ Jalali conversion</text><rect x="854" y="494" width="300" height="92" rx="16" fill="#ffffff" stroke="#a16207" stroke-width="2"/><text x="1004" y="534" text-anchor="middle" font-size="20" font-weight="700" fill="#451a03">fa.py</text><text x="1004" y="562" text-anchor="middle" font-size="14" fill="#78716c">Persian digits · Toman parsing</text>
+<circle cx="600" cy="368" r="118" fill="#78350f"/>
+<text x="600" y="342" text-anchor="middle" font-size="23" font-weight="700" fill="#fff7e8">ExpenseStore</text>
+<text x="600" y="372" text-anchor="middle" font-size="15" fill="#fde68a">store.py</text>
+<text x="600" y="402" text-anchor="middle" font-size="14" fill="#fde68a">entries · budgets</text>
+<text x="600" y="426" text-anchor="middle" font-size="14" fill="#fde68a">Jalali summaries → SQLite</text>
+<text x="1144" y="650" text-anchor="end" font-size="13" fill="#d6d3d1">atillai_expense_tracker</text>
+</svg>
