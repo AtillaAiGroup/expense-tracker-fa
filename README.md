@@ -2,6 +2,13 @@
 
 ![محیط اپ](docs/screenshot.png)
 
+![Demo month: expenses by category and budgets](docs/assets/results.svg)
+
+![Architecture](docs/assets/architecture.svg)
+
+*Charts are computed from the built-in demo seed (`atillai-expense demo`), not
+real finances. Regenerate with `python3 scripts/make_visuals.py`.*
+
 **A Persian-first, zero-dependency personal expense tracker: income/expense
 entries, monthly budgets per category, and Jalali-month summaries with a
 pure-CSS bar chart — CLI and a built-in RTL web UI, all in one SQLite file.**
